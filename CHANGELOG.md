@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## [v0.11.0](https://github.com/epwalsh/rust-cached-path/releases/tag/v0.11.0) - 2026-12-01
+
 ### Added
 
 - Added a `zip-all-codecs` feature that restores `zip`'s full codec set.
